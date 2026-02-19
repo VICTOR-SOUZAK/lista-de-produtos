@@ -6,10 +6,6 @@ let botao = document.createElement('button');
 let calculadora = document.querySelector('button');
 
 
-
-
-
-
 // função principal que engloba o botao adionar//
 function adicionar() {
     if (valor1.value.trim()  !== "") {
@@ -25,11 +21,6 @@ function adicionar() {
         mensagem.className = 'erro';
        
         
-
-
-
-
-
 
 
  
